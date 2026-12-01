@@ -2,6 +2,8 @@
 
 Web development course for T Level Software Development Year Two.
 
+[ ] TODO: Flatten folder structure, once this would be non-destructive to do so.
+
 * [Resources](#resources)
 	* [Language Tutorials](#language-tutorials)
 	* [Learning WebDev](#learning-webdev)
