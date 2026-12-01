@@ -2,8 +2,6 @@
 
 Web development course for Pearson's T Level Software Development Year Two.
 
-[ ] TODO: Flatten folder structure, once this would be non-destructive to do so.
-
 * [Content & Delivery](#content--delivery)
 * [Resources](#resources)
 	* [Language Tutorials](#language-tutorials)
