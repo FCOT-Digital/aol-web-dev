@@ -51,6 +51,8 @@
 1. You now have all the tools to create, list, check and delete users in a database.
 1. Do it!
 
+---
+
 ## Evaluate
 
 1. What have I done about repeated code?
