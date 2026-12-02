@@ -25,6 +25,7 @@ These are essential for a web developer and for the T Level, so I am gently enco
 Within [lessons/webdev](lessons/webdev) there are a series of 90-minute lessons.
 Each is a guided worksheet, but is not complete without a teacher familiar with web development.
 They can be presented on classroom screens using my [markdown renderer](lessons/lib/render.html).
+These should be accompanied by an ongoing project where they apply and embed these skills.
 
 ### PRIDAME
 
@@ -53,6 +54,7 @@ PRIDAME is a teaching structure I have adapted from [PRIMM](https://teachcomputi
 * [exercism](https://exercism.org/)
 
 ### Learning Design
+
 * [UI UX Showcase](https://uiuxshowcase.com/)
 * [Laws of UX](https://lawsofux.com/)
 * [UI Glossary](https://www.uxdesigninstitute.com/blog/ui-glossary/)
@@ -61,6 +63,7 @@ PRIDAME is a teaching structure I have adapted from [PRIMM](https://teachcomputi
 * [UX Myths](https://uxmyths.com/)
 
 ### Specific Tools
+
 * [css-tricks.com](https://css-tricks.com/guides/)
 * [cssreference.io](https://cssreference.io/)
 * [caniuse.com](https://caniuse.com/)
@@ -68,9 +71,11 @@ PRIDAME is a teaching structure I have adapted from [PRIMM](https://teachcomputi
 * [sqlbolt.com](https://sqlbolt.com/)
   
 ### Formal Resources
+
 * [Pearson's Course Documents](https://qualifications.pearson.com/en/qualifications/t-levels/digital-software-development.html)
 
 ### Design Inspiration
+
 * [brandcolors.net](https://brandcolors.net/)
 * [brrranding.com](https://www.brrranding.com/)
 * [ogimage.gallery](https://www.ogimage.gallery/)
@@ -79,11 +84,13 @@ PRIDAME is a teaching structure I have adapted from [PRIMM](https://teachcomputi
 * [brandingstyleguides.com](https://brandingstyleguides.com/guide/)
 
 ### Component Libraries
+
 * [Lucide Icons](https://lucide.dev/)
 * [navbar.gallery](https://www.navbar.gallery/)
 * [motion.dev](https://motion.dev/)
 
 ### Licensing and The Law
+
 * [Open Source Licences List](https://opensource.org/licenses)
 * [Creative Commons](https://creativecommons.org/)
 * [Open Source Licences List](https://opensource.org/licenses)
@@ -98,6 +105,7 @@ PRIDAME is a teaching structure I have adapted from [PRIMM](https://teachcomputi
 * [UK Advertising Standards - CAP Code](https://www.asa.org.uk/codes-and-rulings/advertising-codes/non-broadcast-code.html)
 
 ### Accessibility 
+
 * [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)
 * [Lighthouse Page Audit](https://developer.chrome.com/docs/lighthouse)
 * [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG22/)
@@ -105,10 +113,12 @@ PRIDAME is a teaching structure I have adapted from [PRIMM](https://teachcomputi
 * [Web Accessibility Regulations](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps)
 
 ### Security Resources
+
 * [National Cyber Security Centre](https://www.ncsc.gov.uk/)
 * [OWASP](https://owasp.org/)
 * [portswigger.net](https://portswigger.net/)
 
 ### Free Stuff
+
 * [GitHub Education Pack](https://github.com/education)
 * [Free Resources for Web Devs](https://free-for.dev/)
