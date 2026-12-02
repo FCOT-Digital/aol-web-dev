@@ -1,10 +1,10 @@
 # 22 - Delete Records
 
+![Full Stack Map](../webdev/20_resource_map.png)
+
 * Delete individual records from the database.
 * Witness repeated code into a function.
 * Keep the backend and frontend data in sync.
-
-![Full Stack Map](../webdev/20_resource_map.png)
 
 | CRUD   | REST   | SQL    | Description         |
 |--------|--------|--------|---------------------|
@@ -53,7 +53,13 @@
 
 ## Evaluate
 
+1. What have I done about repeated code?
+    * *Your answer here.*
+1. If I wanted to connect this to a database server, how much would I have to change?
+    * *Your answer here.*
 1. What's been the most difficult part of the backend for you so far? Why?
     * *Your answer here.*
 1. What's been the use of learning backend development?
+    * *Your answer here.*
+1. Soon we'll have finished the core topics of the course. What do you want to learn?
     * *Your answer here.*
