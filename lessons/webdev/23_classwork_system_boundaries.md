@@ -5,7 +5,7 @@
 
 ## Starter (Read Only)
 
-![Starter Sequence Diagram](https://github.com/FCOT-Digital/aol-web-dev/blob/main/lessons/webdev/23_starter_sequence_diagram.png?raw=true)
+![Starter Sequence Diagram](../webdev/23_starter_sequence_diagram.png)
 
 **Discuss the diagram with the person next to you.**
 
@@ -31,7 +31,7 @@ Based on your understanding and learning with AL and AC, use the word bank and a
 _Multiple terms may apply to a numbered connection._
 Be prepared to justify your answers during the class discussion.
 
-![Logical Architecture Diagram](https://github.com/FCOT-Digital/aol-web-dev/blob/main/lessons/webdev/signup_logical_architecture_diagram.png?raw=true)
+![Logical Architecture Diagram](../webdev/23_signup_logical_architecture_diagram.png)
 
 ### Sentence/Word Bank
 
