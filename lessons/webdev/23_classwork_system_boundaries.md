@@ -1,4 +1,3 @@
-
 # 23 - System Boundaries
 
 * Revisiting the system boundaries and layers
