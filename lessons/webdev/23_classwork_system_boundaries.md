@@ -25,6 +25,7 @@
 2. What would you introduce?
 * *Your answer here.*
 
+--- 
 ## Tracing Data Through The Web Stack (Create, Read, Update)
 
 Based on your understanding and learning with AL and AC, use the word bank and a process of elimination to finish the annotations on the diagram.
@@ -74,6 +75,8 @@ Be prepared to justify your answers during the class discussion.
 
 *Be prepared to explain your architectural decisions.* 
 
+--- 
+
 ## Connecting CRUD, REST and SQL (Read, Update)
 Complete the table by replacing `??????` with the appropriate CRUD, REST or SQL terminology or description.
 *Attempt this task from memory before referring to previous lessons. The purpose is to identify what you know and where you need further practice.*
@@ -89,6 +92,7 @@ Complete the table by replacing `??????` with the appropriate CRUD, REST or SQL 
 
 *Once complete, compare your answers with the person next to you and discuss any differences* 
 
+---
 ## Evaluate
 1. How has today's lesson improved your understanding of how the different layers of a web application communicate?
     * *Your answer here.*
