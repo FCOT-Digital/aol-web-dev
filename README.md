@@ -3,6 +3,7 @@
 Web development course for Pearson's T Level Software Development Year Two.
 
 * [Content & Delivery](#content--delivery)
+	* [PRIDAME](#pridame)
 * [Resources](#resources)
 	* [Language Tutorials](#language-tutorials)
 	* [Learning WebDev](#learning-webdev)
@@ -21,8 +22,9 @@ Web development course for Pearson's T Level Software Development Year Two.
 This is about a 100-hour course to teach full stack web development.
 It teaches HTML/CSS, Vue JavaScript, Python Flask, and SQLite.
 It does not teach system architecture, professional practices, or web design.
-These are essential for a web developer and for the T Level, so I am gently encouraging my collegaues to contribute them into this resource.
-Within [lessons/webdev](lessons/webdev) there are a series of 90-minute lessons.
+These are essential for a web developer and for the T Level,
+so I am gently encouraging my collegaues to contribute them into this resource.
+Within [lessons/webdev](lessons/webdev) there are a series of 75-minute lessons.
 Each is a guided worksheet, but is not complete without a teacher familiar with web development.
 They can be presented on classroom screens using my [markdown renderer](lessons/lib/render.html).
 These should be accompanied by an ongoing project where they apply and embed these skills.
@@ -31,9 +33,9 @@ These should be accompanied by an ongoing project where they apply and embed the
 
 PRIDAME is a teaching structure I have adapted from [PRIMM](https://teachcomputing.org/blog/using-primm-to-structure-programming-lessons).
 
-* Added an Evaluate step to encourage metacognitive reflection.
-* Explictly surfaced Debug as a core part of developing software.
-* Renamed Modify to Adapt so the acronym doesn't duplicate letters.
+* Added an `Evaluate` step to encourage metacognitive reflection.
+* Explictly surfaced `Debug` as a core part of developing software.
+* Renamed Modify to `Adapt` so the acronym doesn't duplicate letters.
 
 ## Resources
 
@@ -91,7 +93,6 @@ PRIDAME is a teaching structure I have adapted from [PRIMM](https://teachcomputi
 
 ### Licensing and The Law
 
-* [Open Source Licences List](https://opensource.org/licenses)
 * [Creative Commons](https://creativecommons.org/)
 * [Open Source Licences List](https://opensource.org/licenses)
 * [UK Intellectual Property Office](https://www.gov.uk/intellectual-property-an-overview)
