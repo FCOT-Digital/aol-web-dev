@@ -1,0 +1,71 @@
+from flask import Flask, request
+from pathlib import Path
+import sqlite3
+
+app = Flask(__name__)
+
+def get_db_connection():
+    db_path = Path(__file__).parent / "db" / "25_patch.db"
+    connection = sqlite3.connect(db_path)
+    connection.row_factory = sqlite3.Row
+    return connection
+
+def db_init():
+    with get_db_connection() as connection:
+        cursor = connection.cursor()
+        cursor.execute(
+            '''
+            CREATE TABLE IF NOT EXISTS users (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                email TEXT NOT NULL UNIQUE,
+                display_name TEXT NOT NULL,
+                role TEXT NOT NULL
+            )
+            '''
+        )
+        cursor.execute(
+            '''
+            INSERT OR IGNORE INTO users
+            (email, display_name, role)
+            VALUES (?, ?, ?)
+            ''',
+            ('user@example.com', 'John Doe', 'SysAdmin')
+        )
+
+@app.route('/')
+def home_page():
+    return app.send_static_file('25_patch.html')
+
+@app.route('/api/users', methods=['GET'])
+def list_users():
+    with get_db_connection() as connection:
+        cursor = connection.cursor()
+        cursor.execute('SELECT * FROM users')
+        users = cursor.fetchall()
+        return [dict(user) for user in users]
+
+@app.route('/api/users/<id>', methods=['PATCH'])
+def patch_user(id):
+    data = request.get_json()
+    display_name = data.get('display_name')
+    email = data.get('email')
+
+    with get_db_connection() as connection:
+        cursor = connection.cursor()
+        cursor.execute(
+            '''
+            UPDATE users
+            SET display_name = COALESCE(?, display_name),
+                email        = COALESCE(?, email)
+            WHERE id = ?
+            ''',
+            (display_name, email, id)
+        )
+        if cursor.rowcount == 0:
+            return 'User not found', 404
+
+    return 'User updated successfully', 200
+
+if __name__ == '__main__':
+    db_init()
+    app.run()
