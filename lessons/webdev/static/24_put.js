@@ -18,6 +18,9 @@ Vue.createApp({
             };
             await fetch(`/api/users/${user.id}`, {
                 method: 'PUT',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
                 body: JSON.stringify(updatedUser)
             });
         }
