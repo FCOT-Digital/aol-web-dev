@@ -18,11 +18,11 @@
                 </tr>
             </thead>
             <tbody>
-                <tr v-for="(user, index) in users">
+                <tr v-for="user in users">
                     <td><input type="text" v-model="user.email"></input></td>
                     <td><input type="text" v-model="user.display_name"></input></td>
                     <td>{{ user.role }}</td>
-                    <td><button v-on:click="patchUser(index)">Update</button></td>
+                    <td><button v-on:click="patchUser(user)">Update</button></td>
                 </tr>
             </tbody>
         </table>

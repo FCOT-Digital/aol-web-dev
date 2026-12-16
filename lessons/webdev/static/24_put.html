@@ -17,11 +17,11 @@
                 </tr>
             </thead>
             <tbody>
-                <tr v-for="(user, index) in users">
+                <tr v-for="user in users">
                     <td><input type="text" v-model="user.email"></input></td>
                     <td><input type="text" v-model="user.display_name"></input></td>
                     <td><input type="text" v-model="user.role"></input></td>
-                    <td><button v-on:click="updateUser(index)">Update</button></td>
+                    <td><button v-on:click="updateUser(user)">Update</button></td>
                 </tr>
             </tbody>
         </table>

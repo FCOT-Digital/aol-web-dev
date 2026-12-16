@@ -9,8 +9,7 @@ Vue.createApp({
             const response = await fetch('/api/users');
             this.users = await response.json();
         },
-        async updateUser(index) {
-            const user = this.users[index];
+        async updateUser(user) {
             const updatedUser = {
                 email: user.email,
                 display_name: user.display_name,
