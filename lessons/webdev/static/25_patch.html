@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Signed Up</title>
+    	<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+        <script src="/static/25_patch.js" defer></script>
+    </head>
+    <body>
+        <h1>Users Of This Totally Awesome App!</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>E-Mail</th>
+                    <th>Display Name</th>
+                    <th>Role</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr v-for="(user, index) in users">
+                    <td><input type="text" v-model="user.email"></input></td>
+                    <td><input type="text" v-model="user.display_name"></input></td>
+                    <td>{{ user.role }}</td>
+                    <td><button v-on:click="patchUser(index)">Update</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>
