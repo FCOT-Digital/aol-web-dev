@@ -36,8 +36,9 @@ def signup():
             'INSERT INTO users (email, given_name) VALUES (?, ?)',
             (email, given_name)
         )
+        created_id = cursor.lastrowid
 
-    return jsonify({'message': 'Signed up successfully'}), 201
+    return {'id': created_id}, 201
 
 if __name__ == '__main__':
     app.run()
