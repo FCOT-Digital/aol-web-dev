@@ -1,4 +1,4 @@
-# 25 Patch records
+# 25 - Patch records
 
 * Update a record in a database so that information can be kept up to date.
 * Compare and contrast the PUT and PATCH methods for updating records in a database.
@@ -57,7 +57,6 @@
 | Remove a record   |             |             |             |
 | Replace a record  |             |             |             |
 | Update a record   |             |             |             |
-|-------------------|-------------|-------------|-------------|
 
 1. Apply this to your mini-mock.
 
